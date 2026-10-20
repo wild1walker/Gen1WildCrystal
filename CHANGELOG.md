@@ -1,5 +1,51 @@
 # Changelog
 
+## 1.26.0
+
+Re-pinned to **Gen1WildUI 1.44.0** (from 1.42.0) and **Gen1WildQOL 1.35.0**
+(from 1.33.0).
+
+- **Every battle backdrop fills the screen.** The backdrops end in a flat
+  strip of colour, the part the message box covers, and the picture in the
+  side bars stopped there: on a 4:3 screen the bottom of both side bars was
+  black beside the message box, and with no box up the strip showed as a flat
+  slab. Only the route backdrop filled the screen. Every scene's strip is now
+  filled with the ground just above it, mirrored, so the picture runs to the
+  bottom of the screen in every battle.
+- **TIME OF DAY**: the backdrop follows the map's own night and morning.
+- **CLEAR BOXES**: the message box and the battle menus can let the backdrop
+  show through, from OFF to 100% in steps of 10.
+- **BATTLE BG = WORLD** keeps the world round the battle instead of black,
+  with the picture still in the side bars.
+- The Lighthouse and the towers get hall backdrops, water battles pick sea or
+  lake by the map's fishing group, and a trainer battle no longer stalls as it
+  opens on a handheld.
+- **A Pokémon taken out of the GLOBAL BOX counts as caught** in the Pokédex. A
+  withdrawal only ever marked it seen; loading a save now sweeps the party and
+  the boxes once, so earlier ones count too.
+- **The Bug-Catching Contest gets the battle grid**, with `PARKBALL×20`
+  fitted so the count stays whole.
+- **On the party page the hovered Pokémon walks again**, and the one MOVE
+  carries flashes. Full-colour party icons stay in colour.
+- **ALL 251's Pokédex hints say what is in the way**: MEW's room needs a
+  SOLVED PUZZLE, EKANS and MAREEP in Route 32's grass no longer say SURF, and
+  ARTICUNO in Ice Path B3F and MOLTRES outside Mt. Silver say STRENGTH and
+  16 BADGES.
+
+## 1.25.0
+
+Re-pinned to **Gen1WildUI 1.42.0**.
+
+- A new grass backdrop, and backdrops bigger than the battle placed 1:1 and
+  cropped by the display instead of shrunk back to the battle screen.
+
+## 1.24.0
+
+Re-pinned to **Gen1WildUI 1.41.0**.
+
+- The letterbox bars go round the battle instead of round a rectangle it is
+  not in, and stop where the backdrop's flat bottom strip starts.
+
 ## 1.23.0
 
 Re-pinned to **Gen1WildUI 1.39.0**.

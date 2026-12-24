@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wild_crystal",
   "title": "Wild Crystal",
-  "version": "1.26.0",
+  "version": "1.27.0",
   "author": "wild1walker",
   "repo": "wild1walker/Gen1WildCrystal",
   "summary": "Crystal, played as its own version: the Gen1Wild suite pinned whole, on Johto.",
@@ -10,22 +10,22 @@
   "finish": "sparkle+holo",
   "label": "label.png",
   "base": "crystal",
-  "engine": ">=0.2.57 <2.0.0",
+  "engine": ">=0.2.62 <2.0.0",
   "seal": "sealed",
   "mods": [
     {
       "id": "gen1_wild_qol",
       "source": "github",
       "repo": "wild1walker/Gen1WildQOL",
-      "version": "1.35.0",
-      "sha256": "4d35d62a62476a8818580bd47b44b62d688c935ef652678c44a1744a9e3349ef"
+      "version": "1.35.2",
+      "sha256": "d82e8d596f96259a5ed7aac522c871b9581e41804fb4cfbfc9e2353207473769"
     },
     {
       "id": "gen1_wild_ui",
       "source": "github",
       "repo": "wild1walker/Gen1WildUI",
-      "version": "1.44.0",
-      "sha256": "d931af00a3224c150527dbdcdbe75cadf5ceca568426afc198af94d7a9a43140"
+      "version": "1.44.2",
+      "sha256": "f6932c9f13ae26d67c2b264e36aefe4885b0d8aad53a4db23e7c1ede95bb3bbe"
     }
   ],
   "load_order": [

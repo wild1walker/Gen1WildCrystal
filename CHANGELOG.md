@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.27.0
+
+Re-pinned to **Gen1WildQOL 1.35.2** (from 1.35.0) and **Gen1WildUI 1.44.2**
+(from 1.44.0).
+
+- **Opening an item's menu in the PACK no longer stops the game.** Newer
+  versions of the game read that menu's words off the cartridge, and the PIN
+  row had none there.
+- **The POKéMON BOX opens again.** It stopped the game while any box still had
+  its own name, for the same reason.
+- **Changing REUSABLE TMS or FORGET HM MOVES no longer stops the game.**
+  Neither one works on Crystal, so they are not on the menu here any more.
+- **ALL 251 and GS BALL have a switch that works.** Both were always on, and
+  pressing the switch stopped the game. They are still on unless you turn them
+  off, and a change takes effect the next time you start the game.
+- **An egg or a fainted POKéMON no longer costs the party its frame.**
+- **No more dark bars down the sides of a 3D battle** with a voxel mod and
+  **BATTLE BG** on `WORLD`.
+- **Needs game version 0.2.62 or newer.** Older versions already skipped both
+  of this cart's mods; now the launcher says so.
+
 ## 1.26.0
 
 Re-pinned to **Gen1WildUI 1.44.0** (from 1.42.0) and **Gen1WildQOL 1.35.0**
